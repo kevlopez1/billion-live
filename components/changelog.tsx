@@ -13,10 +13,17 @@ type Entry = {
 }
 
 // ── LA BITÁCORA DEL RETO ───────────────────────────────────────────────
-// Agregá / editá entradas acá (lo más nuevo arriba). Cada entrada es una
+// Agrega / edita entradas aquí (lo más nuevo arriba). Cada entrada es una
 // actualización del reto: qué hiciste, qué pasó, un hito. Esto es lo que
 // hace que la web se sienta VIVA y que la gente vuelva.
 const entries: Entry[] = [
+  {
+    date: "2026-12-10",
+    title: "Hito · Pasamos los $10.000",
+    body:
+      "Con los pagos del 12 de noviembre al 10 de diciembre el contador cruzó los $10.000. Cada uno es un pago real de clientes de PRIME, con su comprobante en la web. Próximo evento: GITEX AI LATAM en São Paulo, 16 y 17 de marzo de 2027.",
+    tag: "🎯 Hito",
+  },
   {
     date: "2026-06-30",
     title: "Día 1 · El relanzamiento",

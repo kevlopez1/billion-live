@@ -19,7 +19,7 @@ const milestones: Milestone[] = [
   { title: "$10 · El inicio", sub: "Desde la crisis, en cámara.", status: "done", amount: 10 },
   { title: "Escalar PRIME", sub: "Más clientes, más MRR — el motor a fondo", status: "now" },
   { title: "$10.000 recaudado", sub: "Prueba de que el modelo funciona", status: "next", amount: 10_000 },
-  { title: "GITEX · Dubái", sub: "El próximo evento, en persona", status: "next", tag: "✈️ Viaje" },
+  { title: "GITEX AI LATAM · São Paulo", sub: "16–17 mar 2027 · el próximo evento, en persona", status: "next", tag: "✈️ Viaje" },
   { title: "$100.000", sub: "Un cuarto del camino al auto", status: "next", amount: 100_000 },
   { title: "Silicon Valley · California", sub: "El corazón de la tecnología", status: "next", tag: "✈️ Viaje" },
   { title: "$450.000 · Mercedes-AMG Mansory", sub: "La meta pública del reto", status: "next", tag: "🏁 Meta", amount: 450_000 },
