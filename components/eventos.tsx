@@ -2,7 +2,7 @@
 
 import { useState } from "react"
 import { createPortal } from "react-dom"
-import { MapPin, X } from "lucide-react"
+import { CalendarDays, MapPin, X } from "lucide-react"
 import { PrimeMark } from "@/components/prime-mark"
 
 // Eventos a los que Kev asiste como fundador de PRIME. Prueba de que el reto se
@@ -25,11 +25,35 @@ const eventos = [
   },
 ]
 
+// El próximo, sin credencial todavía: va aparte y sin foto.
+const proximo = {
+  nombre: "GITEX AI LATAM",
+  fecha: "16–17 mar 2027",
+  lugar: "Anhembi · São Paulo, Brasil",
+}
+
 export function Eventos() {
   const [open, setOpen] = useState<string | null>(null)
 
   return (
     <div>
+      <div className="mb-3 flex items-center gap-3 rounded-2xl border border-gold/45 bg-gold/[0.07] p-3 pr-4">
+        <span className="flex h-14 w-[46px] shrink-0 items-center justify-center rounded-xl bg-gold/15 text-gold">
+          <CalendarDays className="h-5 w-5" />
+        </span>
+        <div className="min-w-0 flex-1">
+          <div className="flex items-center gap-2">
+            <span className="truncate font-display text-[13px] font-extrabold tracking-tight">{proximo.nombre}</span>
+            <span className="shrink-0 rounded-full border border-gold/50 bg-gold/10 px-1.5 py-px text-[9px] font-bold uppercase tracking-wide text-gold">
+              Próximo
+            </span>
+          </div>
+          <div className="mt-0.5 flex items-center gap-1 text-[10px] text-muted-foreground">
+            <MapPin className="h-2.5 w-2.5 shrink-0" />
+            <span className="truncate">{proximo.lugar} · {proximo.fecha}</span>
+          </div>
+        </div>
+      </div>
       {/* Filas compactas, no tarjetas grandes. Las credenciales son verticales
           (4/5): a ancho completo cada una medía media pantalla y la sección
           entera pasaba de 1.200 px. Como fila, la miniatura basta para
