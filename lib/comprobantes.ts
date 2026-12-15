@@ -26,6 +26,8 @@ export const COMPROBANTES: Comprobante[] = [
   { src: "/images/comprobantes/cobro-qr-20261204-421_4.jpg", bs: 421.4, bank: "Cobro QR", date: "4 dic 2026" },
   { src: "/images/comprobantes/cobro-qr-20261130-1745.jpg", bs: 1745, bank: "Cobro QR", date: "30 nov 2026" },
   { src: "/images/comprobantes/cobro-qr-20261128-1000.jpg", bs: 1000, bank: "Cobro QR", date: "28 nov 2026" },
+  { src: "/images/comprobantes/cobro-qr-20261127-350.jpg", bs: 350, bank: "Cobro QR", date: "27 nov 2026" },
+  { src: "/images/comprobantes/cobro-qr-20261125-1745.jpg", bs: 1745, bank: "Cobro QR", date: "25 nov 2026" },
   { src: "/images/comprobantes/cobro-qr-20261120-350.jpg", bs: 350, bank: "Cobro QR", date: "20 nov 2026" },
   { src: "/images/comprobantes/cobro-qr-20261118-564_78.jpg", bs: 564.78, bank: "Cobro QR", date: "18 nov 2026" },
   { src: "/images/comprobantes/cobro-qr-20261117-5890.jpg", bs: 5890, bank: "Cobro QR", date: "17 nov 2026" },
