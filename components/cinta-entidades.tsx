@@ -8,7 +8,7 @@ const ENTIDADES = [
     COMPROBANTES.map((c) => {
       const [a, b] = c.bank.split(" · ")
       return (a === "Empresa" || a === "Efectivo") && b ? b : a
-    }).filter((e) => !e.startsWith("Transferencia") && !e.startsWith("cliente")),
+    }).filter((e) => !e.startsWith("Transferencia") && !e.startsWith("cliente") && !e.startsWith("Cobro")),
   ),
 ]
 
