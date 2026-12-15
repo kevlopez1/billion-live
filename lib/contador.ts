@@ -17,7 +17,7 @@ export const CHALLENGE_DEADLINE = "2027-06-30" // límite: 12 meses
  * Lo recaudado hasta hoy. Es LA fuente del número: lo usan el contador de la
  * home, /profile y la vista previa al compartir el link.
  */
-export const RECAUDADO = 9142 // 8635 + 507 (Bs 6.000 del 10 y 12 nov ÷ 11,83) — edita aquí o desde /control
+export const RECAUDADO = 10767 // 9142 + 1625 (Bs 19.228,20 del 12 nov al 10 dic ÷ 11,83) — edita aquí o desde /control
 
 /**
  * El valor guardado en la base (`global_metrics`), SOLO si es del reto.

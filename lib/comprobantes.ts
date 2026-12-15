@@ -19,6 +19,18 @@ export type Comprobante = {
 }
 
 export const COMPROBANTES: Comprobante[] = [
+  // Reporte de ventas del QR de cobro: el detalle no dice el banco de quien paga.
+  { src: "/images/comprobantes/cobro-qr-20261210b-2500.jpg", bs: 2500, bank: "Cobro QR", date: "10 dic 2026" },
+  { src: "/images/comprobantes/cobro-qr-20261210a-2500.jpg", bs: 2500, bank: "Cobro QR", date: "10 dic 2026" },
+  { src: "/images/comprobantes/cobro-qr-20261207-3000.jpg", bs: 3000, bank: "Cobro QR", date: "7 dic 2026" },
+  { src: "/images/comprobantes/cobro-qr-20261204-421_4.jpg", bs: 421.4, bank: "Cobro QR", date: "4 dic 2026" },
+  { src: "/images/comprobantes/cobro-qr-20261130-1745.jpg", bs: 1745, bank: "Cobro QR", date: "30 nov 2026" },
+  { src: "/images/comprobantes/cobro-qr-20261128-1000.jpg", bs: 1000, bank: "Cobro QR", date: "28 nov 2026" },
+  { src: "/images/comprobantes/cobro-qr-20261120-350.jpg", bs: 350, bank: "Cobro QR", date: "20 nov 2026" },
+  { src: "/images/comprobantes/cobro-qr-20261118-564_78.jpg", bs: 564.78, bank: "Cobro QR", date: "18 nov 2026" },
+  { src: "/images/comprobantes/cobro-qr-20261117-5890.jpg", bs: 5890, bank: "Cobro QR", date: "17 nov 2026" },
+  { src: "/images/comprobantes/cobro-qr-20261116-847_17.jpg", bs: 847.17, bank: "Cobro QR", date: "16 nov 2026" },
+  { src: "/images/comprobantes/cobro-qr-20261112-409_85.jpg", bs: 409.85, bank: "Cobro QR", date: "12 nov 2026" },
   { src: "/images/comprobantes/ganadero-qr-2500.jpg", bs: 2500, bank: "Banco Ganadero · QR", date: "12 nov 2026" },
   { src: "/images/comprobantes/ganadero-qr-3500.jpg", bs: 3500, bank: "Banco Ganadero · QR", date: "10 nov 2026" },
   // El extracto no dice desde qué banco llegó: se pone solo lo que sí dice.
